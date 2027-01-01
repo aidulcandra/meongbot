@@ -4,6 +4,11 @@
   - Store: SQLite
   - Authentication: QR Code
 
+## Installing
+1. Clone the repo
+2. Go inside the cloned repo folder
+3. Run `npm install`
+
 ## Connecting
 1. Terminal shows QR Code
 2. Open WhatsApp on your phone
