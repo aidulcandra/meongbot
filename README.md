@@ -1,8 +1,8 @@
-  # MeongBot
-  A WhatsApp bot powered by Zapo. Runs on Node.js.
+# MeongBot
+A WhatsApp bot powered by Zapo. Runs on Node.js.
 
-  - Store: SQLite
-  - Authentication: QR Code
+- Store: SQLite
+- Authentication: QR Code
 
 ## Installing
 1. Clone the repo
