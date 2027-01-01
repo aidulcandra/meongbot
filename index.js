@@ -7,6 +7,7 @@ fs.mkdirSync('.auth', { recursive: true })
 
 const client = new WaClient({
     sessionId: 'meongbot',
+    deviceOsDisplayName: 'MeongBot',
     store: createStore({
         backends: {
             sqlite: createSqliteStore({
